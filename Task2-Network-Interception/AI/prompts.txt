@@ -1,0 +1,10 @@
+1- @Task2-Network-Interception/script.py use python playwright, Go to this link: https://cd.captchaaiplus.com/turnstile.html 
+Open the site and immediately block/Intercept the captcha (turnstile from loading) while capturing it’s details 
+- Sitekey
+- Pageaction, cdata, pagedata
+Inject a valid token captured from @Task1-Stealth-Assessment/script.py , note that i run the script and saved the token @Task2-Network-Interception/.env .
+You should show me that the turnstile does not load, and after injecting the token and pressing submit you get “Success! Verified”
+Note that i inspected the provided web page and saved it's code @Task1-Stealth-Assessment/cf-page.html you can use this file to write a valid script. use context7
+
+2- Create new .md file to explain @Task2-Network-Interception/script.py file in detail.
+

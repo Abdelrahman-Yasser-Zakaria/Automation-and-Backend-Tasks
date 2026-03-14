@@ -1,0 +1,15 @@
+description = """
+Create or edit the README.md file for this repository.
+"""
+
+prompt = """
+Read all files in this project, then edit or create a comprehensive "README.md" file that includes the following:
+
+- A clear and concise project overview, detailing its purpose, functionality, and key features.
+- Create a Mermaid system design diagram for the entire project.
+- Create a directory structure for the entire project.
+- A breakdown of the technologies, frameworks, and tools used, including any relevant dependencies.
+- Step-by-step instructions on how to clone the repository, install necessary dependencies, and run the project on a local machine.
+
+Ensure the "README.md" is well-structured, and easy to read.
+"""

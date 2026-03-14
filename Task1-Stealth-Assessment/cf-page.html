@@ -1,0 +1,210 @@
+<html lang="en" data--h-bstatus="0OBSERVED" class="">
+  <head data--h-bstatus="0OBSERVED">
+    <meta charset="UTF-8" data--h-bstatus="0OBSERVED" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+      data--h-bstatus="0OBSERVED"
+    />
+    <title data--h-bstatus="0OBSERVED">Cloudflare Turnstile Demo</title>
+    <script
+      src="https://challenges.cloudflare.com/turnstile/v0/api.js"
+      async=""
+      defer=""
+      data--h-bstatus="0OBSERVED"
+    ></script>
+    <style data--h-bstatus="0OBSERVED">
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+      }
+      form {
+        width: 350px;
+        border: 1px solid #ddd;
+        padding: 15px;
+      }
+      label,
+      input,
+      .cf-turnstile {
+        display: block;
+        margin-bottom: 10px;
+        padding: 5px;
+      }
+    </style>
+    <style id="hb-stylesheet" data--h-bstatus="0OBSERVED">
+      img.hb-blur,
+      video.hb-blur {
+        filter: blur(40px) grayscale(100%) !important;
+        transition: filter 0.1s ease !important;
+        opacity: unset !important;
+      }
+
+      .hb-blur-temp {
+        animation: hb-blur-temp 20000ms ease-in-out forwards !important;
+      }
+      .hb-hide-temp {
+        animation: hb-hide-temp 6000ms ease-in-out forwards !important;
+      }
+
+      #hb-in-canvas {
+        display: none !important;
+        visibility: hidden !important;
+      }
+
+      @keyframes hb-hide-temp {
+        0% {
+          visibility: hidden;
+        }
+        95% {
+          visibility: hidden;
+        }
+        100% {
+          visibility: visible;
+        }
+      }
+
+      @keyframes hb-blur-temp {
+        0% {
+          visibility: hidden;
+        }
+        28% {
+          visibility: hidden;
+        }
+        30% {
+          visibility: visible;
+          filter: blur(40px) grayscale(100%);
+        }
+        95% {
+          filter: blur(40px) grayscale(100%);
+        }
+        100% {
+          visibility: visible;
+          filter: unset;
+        }
+      }
+
+      .hb-wrapper {
+        position: absolute;
+        pointer-events: none;
+      }
+
+      .hb-rect {
+        will-change:
+          width, height, top, left, right, bottom, transform, opacity;
+        transition: all 0.3s ease;
+        position: absolute;
+        border-radius: 5px;
+        background: rgba(255, 255, 255, 0.2);
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        backdrop-filter: blur(40px) grayscale(100%);
+        -webkit-backdrop-filter: blur(40px) grayscale(100%);
+        pointer-events: none;
+      }
+    </style>
+    <style
+      id="__web-inspector-hide-shortcut-style__"
+      data--h-bstatus="0OBSERVED"
+    >
+      .__web-inspector-hide-shortcut__,
+      .__web-inspector-hide-shortcut__ * {
+        visibility: hidden !important;
+      }
+    </style>
+  </head>
+  <body
+    cz-shortcut-listen="true"
+    data-new-gr-c-s-check-loaded="14.1276.0"
+    data-gr-ext-installed=""
+    data--h-bstatus="0OBSERVED"
+  >
+    <form id="turnstile-form" data--h-bstatus="0OBSERVED">
+      <h3 data--h-bstatus="0OBSERVED">Sample Form with Cloudflare Turnstile</h3>
+
+      <label data--h-bstatus="0OBSERVED">First Name</label>
+      <input
+        type="text"
+        name="first_name"
+        value="Jane"
+        readonly=""
+        required=""
+        data--h-bstatus="0OBSERVED"
+      />
+
+      <label data--h-bstatus="0OBSERVED">Last Name</label>
+      <input
+        type="text"
+        name="last_name"
+        value="Smith"
+        readonly=""
+        required=""
+        data--h-bstatus="0OBSERVED"
+      />
+
+      <!-- Cloudflare Turnstile widget -->
+      <div
+        class="cf-turnstile"
+        data-sitekey="0x4AAAAAAB4f8DxT2p1q1sgQ"
+        data--h-bstatus="0OBSERVED"
+      >
+        <div data--h-bstatus="0OBSERVED">
+          <input
+            type="hidden"
+            name="cf-turnstile-response"
+            id="cf-chl-widget-4frzo_response"
+            data--h-bstatus="0OBSERVED"
+            value="0.dKX8RRJkQ8EEt4MRqjCwqf1fcKiHcS7YAsO45FCdQc3g3c3KbQpVGDGFuXUq0XCV0rP30Mq7G3dDejR24W1ct3MxGEnS1SbgkWDRqGpKQWbsk9BKfWQRnw1htgjw6XQFQkG7lbYXYENlQxeWXPqhDp9YueFVLQJ1GDgNP2zN8uH3URYJhv3BcSxBUIkqUxS6IDvGbO5Cmed-UfUGZ8sVlWDa2Dwf5PgefHPzBzXs26qNmhGogKUTdLNGWTVMH_iGUN1zH65xiXu6Avpn-sVUZTrJPjhj-cDhcat3qWxEsmGwFEMnb93PNM_j1q3CS8cXc9zXM-qiBx_s25vh1B9h3qBMtmeyjUxTcnoAVrTOR4iihBnlsDSiAPXz_OGjHptfY_rYKgcxs1ZIsgf2iAfQTc-GJIrs8acqbnflzM6LHF4txMaUAq-5UeLIOFqqgyqbwVld4S_RXHnwh5ag5Pf2x4isSo-Osn-p7pQOC3touUnpnAzD_iwZoQDPzabWcVQ_K-SKzqHyXDRbRtBv-1iVIYCW1i8fHcqILI22PK2N2eSPzXrkXYueYupc3o5iF4LRKKPxIYeo0RYRO1Og2eMQy9Wji4AsVdeg-p9ZX6r3pchtlFVfx13u_yyVb0EPXVVbr9WoYkMkM5oEgM8xMPao3RK2g3fbZE4BOee477HjEWA0UeZxYkPkwk6KsB9XqZoaCmyXGsETtNhoThIFbYoLI-4XVCD_pBlXCylWXUIEo0Vm2e7XNPiN-JLQX5VP9IiP2J13hOa6WFC7ar66PELy5slQ31YkxHVG2OIl_sseIT2rvAfkNjzrX7NrIdtrUfUgm-qBb6A735UfOsr6U690Al191-n7hwJCRCRGseh6jfh-reLiIAJnaSTHr7Ix3uHDZDXFn4P2TT-ADB5fDiv-gyuPjLNNqlvVuLKt20x7aeM.CsaNt3NzcwVYrlamUL3RPQ.a4682aaa332a9fc2a2f2da38c5e27106711ecd4d574f2cb29cba3ab20c505d06"
+          />
+        </div>
+      </div>
+
+      <input type="submit" value="Submit" data--h-bstatus="0OBSERVED" />
+
+      <p id="result" data--h-bstatus="0OBSERVED"></p>
+    </form>
+
+    <script data--h-bstatus="0OBSERVED">
+      document
+        .getElementById("turnstile-form")
+        .addEventListener("submit", async function (e) {
+          e.preventDefault();
+
+          const resultEl = document.getElementById("result");
+
+          // Get the Turnstile response token
+          const token = document.querySelector(
+            '[name="cf-turnstile-response"]',
+          ).value;
+
+          if (!token) {
+            resultEl.innerText =
+              "Error: Please complete the Turnstile verification.";
+            return;
+          }
+
+          const formData = new FormData(this);
+          formData.append("cf-turnstile-response", token);
+
+          // Replace with your verification endpoint
+          const res = await fetch("turnstile-verify.php", {
+            method: "POST",
+            body: formData,
+          });
+
+          const text = await res.text();
+          resultEl.innerText = text;
+        });
+    </script>
+    <script
+      defer=""
+      src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"
+      integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg=="
+      data-cf-beacon='{"version":"2024.11.0","token":"75e3bae11de34722af26a28587ab737c","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+      crossorigin="anonymous"
+      data--h-bstatus="0OBSERVED"
+    ></script>
+  </body>
+  <grammarly-desktop-integration
+    data-grammarly-shadow-root="true"
+    data--h-bstatus="0OBSERVED"
+  ></grammarly-desktop-integration>
+</html>

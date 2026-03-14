@@ -1,0 +1,5 @@
+1- Using python playwright, Go to link https://cd.captchaaiplus.com/turnstile.html
+Ensure to get verified (Success!) for the captcha (turnstile) click submit and get the success final message and print the turnstile token
+2- Use context7 to pull the latest documentation for both playwright and playwright-stealth packages, and use them in proper way to solve @script.py issues.
+3- After running the @script.py the web page display this error @AI/images/verification-failed.png
+4- Create .md file to explain @script.py file in detail.

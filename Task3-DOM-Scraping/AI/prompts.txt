@@ -1,0 +1,15 @@
+Inside the plan mode:
+
+1- Make a python playwright automation script that does the following:
+- Opens this URL: https://egypt.blsspainglobal.com/Global/CaptchaPublic/GenerateCaptcha?data=4CDiA9odF2%2b%2bsWCkAU8htqZkgDyUa5SR6waINtJfg1ThGb6rPIIpxNjefP9UkAaSp%2fGsNNuJJi5Zt1nbVACkDRusgqfb418%2bScFkcoa1F0I%3d
+- There are many images in that site(100+), you are required to do the following.
+   - Scrap all images as base64 encoded & save them to file “allimages.json”
+   - Scrap only the 9 Images as base64 encoded visible to you as a human and save them to file “visible_images_only.json”
+- There are many text instructions on that site(100+), you are required to scrap the visible one to you as a human
+
+Note that i open this URL: https://egypt.blsspainglobal.com/Global/CaptchaPublic/GenerateCaptcha?data=4CDiA9odF2%2b%2bsWCkAU8htqZkgDyUa5SR6waINtJfg1ThGb6rPIIpxNjefP9UkAaSp%2fGsNNuJJi5Zt1nbVACkDRusgqfb418%2bScFkcoa1F0I%3d
+, inspect the web page and copy the html code and save it @AI/blsspainglobal-page.html .
+
+Normal mode:
+
+1- Create new .md file to explain @script.py file in detail.
